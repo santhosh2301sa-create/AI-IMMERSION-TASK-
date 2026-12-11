@@ -1,0 +1,8 @@
+{
+  "name": "FindIQ – AI Smart Lost & Found System",
+  "description": "Intelligent multimodal lost and found matching platform powered by AI embeddings, semantic NLP, geospatial proximity, and privacy-preserving ownership verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
